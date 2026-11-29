@@ -1,0 +1,15 @@
+{
+  "brand": {
+    "name": "Kera",
+    "tagline": "Furniture and home goods, delivered across Georgia"
+  },
+  "common": {
+    "addToCart": "Add to cart",
+    "viewProduct": "View product",
+    "inStock": "In stock",
+    "outOfStock": "Out of stock",
+    "lowStock": "Only {count} left",
+    "sale": "Sale",
+    "new": "New"
+  }
+}
